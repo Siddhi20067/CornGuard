@@ -255,10 +255,11 @@ Submit the completed project report and prepare for the final project demonstrat
 
 ## Team Members
 
-- Member 1: [Your Name]
-- Member 2: [Team Member Name]
-- Member 3: [Team Member Name]
+- Member 1: [Siddhi Vitthal Patil]
+- Member 2: [Mayuri Santosh Patil]
+- Member 3: [Dipasha Pravin Mahajan]
+- Member 4: [Tanuja Dhanraj Patil]
 
 ## Guided By
 
-[Project Guide Name]
+[Project Guide: Prof.S.P.Salunkhe]
